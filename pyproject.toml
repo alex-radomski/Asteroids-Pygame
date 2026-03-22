@@ -1,0 +1,8 @@
+[project]
+name = "asteroids"
+description = "Guided project making asteroids-like game in Python with pygame"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pygame==2.6.1",
+]
