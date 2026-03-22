@@ -1,5 +1,6 @@
 [project]
 name = "asteroids"
+version = "0.1.0"
 description = "Guided project making asteroids-like game in Python with pygame"
 readme = "README.md"
 requires-python = ">=3.13"

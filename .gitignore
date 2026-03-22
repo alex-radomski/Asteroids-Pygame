@@ -1,3 +1,5 @@
 .venv
 .python-version
 uv.lock
+__pycache__
+game_state.jsonl
