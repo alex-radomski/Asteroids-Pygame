@@ -3,3 +3,4 @@
 uv.lock
 __pycache__
 game_state.jsonl
+game_events.jsonl
